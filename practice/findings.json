@@ -1,0 +1,12 @@
+[
+          {
+                    "name": "bob",
+                    "issue": "User bob does not have an MFA enabled.",
+                    "severity": "Medium"
+          },
+          {
+                    "name": "carol",
+                    "issue": "User carol does not have an MFA enabled and is an admin.",
+                    "severity": "High"
+          }
+]

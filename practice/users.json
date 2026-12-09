@@ -1,0 +1,22 @@
+[
+    {
+        "name": "alice",
+        "mfa_enabled": true,
+        "is_admin": true
+    },
+    {
+        "name": "bob",
+        "mfa_enabled": false,
+        "is_admin": false
+    },
+    {
+        "name": "carol",
+        "mfa_enabled": false,
+        "is_admin": true
+    },
+    {
+        "name": "dev",
+        "mfa_enabled": true,
+        "is_admin": false
+    }
+]
